@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "nopush",
+  "version": "${version}",
+  "name": "NoPush",
+  "description": "Blokuje odpychanie przez byty, ciecze i bloki. GUI pod klawiszem M.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.nopush.NoPush"] },
+  "mixins": ["nopush.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
